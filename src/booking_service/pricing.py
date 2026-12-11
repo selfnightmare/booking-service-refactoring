@@ -27,13 +27,9 @@ class HourlyRateStrategy:
 PRICING_STRATEGIES: dict[str, PricingStrategy] = {
     "desk": HourlyRateStrategy(hourly_rate=500.0),
     "room": HourlyRateStrategy(hourly_rate=1500.0, bulk_threshold_hours=4, bulk_discount=0.10),
-    "hall": HourlyRateStrategy(
-        hourly_rate=4000.0, allowed_promo="TEAM15", promo_discount=0.15
-    ),
+    "hall": HourlyRateStrategy(hourly_rate=4000.0, allowed_promo="TEAM15", promo_discount=0.15),
     "vip": HourlyRateStrategy(hourly_rate=6000.0, fixed_fee=1000.0),
-    "event": HourlyRateStrategy(
-        hourly_rate=10000.0, bulk_threshold_hours=7, bulk_discount=0.20
-    ),
+    "event": HourlyRateStrategy(hourly_rate=10000.0, bulk_threshold_hours=7, bulk_discount=0.20),
 }
 
 GLOBAL_PROMOS: dict[str, float] = {
